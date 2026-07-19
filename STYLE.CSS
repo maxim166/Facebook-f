@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+body{
+    overflow:hidden;
+    background:#0a192f;
+}
+
+.app-container{
+    width:100vw;
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(180deg,rgba(10,25,47,.95),rgba(20,40,80,.95)),
+    url("font.jpg.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+/* ===========================
+   LES PAGES
+=========================== */
+
+section{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:100%;
+    opacity:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:all .8s ease;
+}
+
+section.active{
+    left:0;
+    opacity:1;
+}
+
+#page-bienvenu{
+    z-index:2;
+}
+
+#page-identite{
+    z-index:1;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+    width:90%;
+    max-width:400px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:35px 25px;
+    color:white;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+.card h1{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.card p{
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group input,
+.input-group select{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    outline:none;
+    background:rgba(255,255,255,.15);
+    color:white;
+    font-size:15px;
+}
+
+.input-group input::placeholder{
+    color:white;
+}
+
+.input-group select option{
+    color:#333;
+}
+
+/* ===========================
+   BOUTON
+=========================== */
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#0f8a3c;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+/* ===========================
+   POPUP
+=========================== */
+
+#overlay{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+    backdrop-filter:blur(5px);
+    z-index: 9998;
+}
+
+#popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(.7);
+    opacity:0;
+    background:white;
+    color:#333;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.5s;
+    z-index: 9999;
+}
+
+#popup.show{
+    opacity:1;
+    transform:translate(-50%,-50%) scale(1);
+}

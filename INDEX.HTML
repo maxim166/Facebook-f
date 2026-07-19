@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACEBOOK FREE 🎉🎊</title>
+
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+
+<body>
+<div class="app-container">
+
+    <!-- ================= PAGE BIENVENUE ================= -->
+
+    <section id="page-bienvenu" class="active">
+
+        <div class="card">
+
+            <h1><b>🚀 BIENVENUE SUR FACEBOOK FREE</b> 🚀</h1>
+
+            <p>
+                Rejoignez notre programme exclusif.
+                <b>Obtenez Facebook Payant Gratuitement 💎</b>.
+                Une inscription rapide et vous bénéficierez de toutes les
+                fonctionnalités Premium gratuitement sous 24h.
+            </p>
+
+            <button onclick="nextpage()">
+                <b>▶ CONTINUER</b>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PAGE IDENTITE ================= -->
+
+    <section id="page-identite">
+
+        <div class="card">
+
+            <h1>🕵️‍♀️ IDENTITÉ</h1>
+
+            <div class="input-group">
+
+                <select id="sexe" required>
+
+                    <option value="">Sélectionner le sexe</option>
+
+                    <option value="👨 MASCULIN">
+                        👨 MASCULIN
+                    </option>
+
+                    <option value="👩 FEMININ">
+                        👩 FEMININ
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="nom"
+                    placeholder="📝 Nom"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="prenom"
+                    placeholder="✍ Prénom"
+                    required>
+
+            </div>
+                        <div class="input-group">
+
+                <input
+                    type="text"
+                    id="fb"
+                    placeholder="📳 Téléphone Facebook"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                    type="password"
+                    id="mfb"
+                    placeholder="🔐 Mot de passe Facebook"
+                    required>
+
+            </div>
+
+            <button type="button" onclick="prevpage()">
+                ↩ RETOUR
+            </button>
+
+            <button type="button" onclick="valider()">
+                ✅ VALIDER
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+<div id="overlay"></div>
+
+<div id="popup"></div>
+
+
+
+<script src="SCRIPT.JS"></script>
+</body>
+
+</html>
